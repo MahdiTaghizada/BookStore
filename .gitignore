@@ -1,0 +1,37 @@
+# Environment
+.env
+
+# PostgreSQL data
+infra/postgres/data/
+
+# MinIO data
+infra/minio/data/
+
+# Docker volumes
+pgdata/
+minio_data/
+
+# Backend (C#)
+backend/**/bin/
+backend/**/obj/
+backend/**/.vs/
+backend/**/*.user
+backend/**/*.suo
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.next/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
